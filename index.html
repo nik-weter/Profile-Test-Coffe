@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Три пончика и чашка кофе — Specialty Coffee</title>
+    <title>2 пончика и кофе — Specialty Coffee</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=SF+Pro+Display:wght@200;300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
@@ -343,7 +343,6 @@
             z-index: 1;
         }
 
-        /* Абстрактные градиентные сферы — Apple стиль */
         .hero-orb {
             position: absolute;
             border-radius: 50%;
@@ -464,7 +463,6 @@
             to { opacity: 1; transform: translateY(0); }
         }
 
-        /* Кнопки — Apple стиль */
         .btn-apple {
             display: inline-flex;
             align-items: center;
@@ -521,7 +519,6 @@
             transform: translateX(3px);
         }
 
-        /* Скролл-индикатор */
         .scroll-cue {
             position: absolute;
             bottom: 2.5rem;
@@ -603,7 +600,7 @@
         }
 
         /* ═══════════════════════════════════════
-           ABOUT — Split layout
+           ABOUT
         ═══════════════════════════════════════ */
         .about-section {
             background: var(--white);
@@ -773,7 +770,7 @@
         }
 
         /* ═══════════════════════════════════════
-           MENU — Три карточки
+           MENU — Кофе
         ═══════════════════════════════════════ */
         .menu-section {
             background: var(--off-white);
@@ -900,10 +897,137 @@
         }
 
         /* ═══════════════════════════════════════
+           DONUTS — НОВЫЙ РАЗДЕЛ
+        ═══════════════════════════════════════ */
+        .donuts-section {
+            background: var(--white);
+        }
+
+        .donuts-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 1.5rem;
+        }
+
+        .donut-card {
+            background: var(--white);
+            border-radius: var(--radius-lg);
+            overflow: hidden;
+            border: 0.5px solid rgba(0, 0, 0, 0.04);
+            transition: all 0.5s var(--ease);
+            position: relative;
+            box-shadow: var(--shadow-subtle);
+        }
+
+        .donut-card:hover {
+            transform: translateY(-12px) scale(1.01);
+            box-shadow: var(--shadow-xl);
+            border-color: transparent;
+        }
+
+        .donut-card-visual {
+            height: 220px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .donut-card-gradient {
+            width: 100%;
+            height: 100%;
+            display: grid;
+            place-items: center;
+            transition: transform 0.6s var(--ease);
+        }
+
+        .donut-card:hover .donut-card-gradient {
+            transform: scale(1.06);
+        }
+
+        .donut-grad-1 {
+            background: linear-gradient(160deg, #fce4d6 0%, #e8b89d 40%, #c48a6b 100%);
+        }
+        .donut-grad-2 {
+            background: linear-gradient(160deg, #f3e5f5 0%, #d7b5d8 40%, #b087b3 100%);
+        }
+        .donut-grad-3 {
+            background: linear-gradient(160deg, #e8f5e9 0%, #b8d9b0 40%, #7fb07a 100%);
+        }
+        .donut-grad-4 {
+            background: linear-gradient(160deg, #fff8e1 0%, #f5d99b 40%, #d4a84a 100%);
+        }
+        .donut-grad-5 {
+            background: linear-gradient(160deg, #fce4ec 0%, #f8b0c0 40%, #d4768a 100%);
+        }
+        .donut-grad-6 {
+            background: linear-gradient(160deg, #e3f2fd 0%, #90caf9 40%, #42a5f5 100%);
+        }
+
+        .donut-card-emoji {
+            font-size: 4.5rem;
+            filter: drop-shadow(0 8px 20px rgba(0,0,0,0.12));
+            transition: transform 0.5s var(--ease-spring);
+        }
+
+        .donut-card:hover .donut-card-emoji {
+            transform: scale(1.15) rotate(-5deg);
+        }
+
+        .donut-card-tag {
+            position: absolute;
+            top: 1rem;
+            left: 1rem;
+            padding: 0.3rem 0.75rem;
+            background: var(--glass);
+            backdrop-filter: blur(15px);
+            -webkit-backdrop-filter: blur(15px);
+            border: 0.5px solid var(--glass-border);
+            border-radius: 980px;
+            font-size: 0.7rem;
+            font-weight: 600;
+            letter-spacing: 0.02em;
+            color: var(--near-black);
+        }
+
+        .donut-card-body {
+            padding: 1.5rem 1.5rem 1.8rem;
+        }
+
+        .donut-card-name {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.35rem;
+            font-weight: 600;
+            color: var(--black);
+            margin-bottom: 0.3rem;
+            letter-spacing: -0.01em;
+        }
+
+        .donut-card-price {
+            font-size: 1.1rem;
+            font-weight: 600;
+            color: var(--accent);
+            margin-bottom: 0.8rem;
+            letter-spacing: -0.01em;
+        }
+
+        .donut-card-desc {
+            font-size: 0.88rem;
+            font-weight: 300;
+            color: var(--medium-gray);
+            line-height: 1.6;
+            margin-bottom: 1rem;
+        }
+
+        .donut-card-meta {
+            display: flex;
+            gap: 0.4rem;
+            flex-wrap: wrap;
+        }
+
+        /* ═══════════════════════════════════════
            CONTACT
         ═══════════════════════════════════════ */
         .contact-section {
-            background: var(--white);
+            background: var(--off-white);
         }
 
         .contact-layout {
@@ -913,7 +1037,7 @@
         }
 
         .contact-card {
-            background: var(--off-white);
+            background: var(--white);
             border-radius: var(--radius-lg);
             padding: 2.5rem;
             border: 0.5px solid rgba(0, 0, 0, 0.04);
@@ -932,7 +1056,7 @@
             gap: 1rem;
             padding: 1rem;
             margin-bottom: 0.75rem;
-            background: var(--white);
+            background: var(--off-white);
             border-radius: var(--radius-sm);
             transition: all 0.3s var(--ease);
             border: 0.5px solid transparent;
@@ -975,7 +1099,6 @@
             color: var(--accent);
         }
 
-        /* Часы работы — тёмная карточка */
         .hours-card {
             background: var(--near-black);
             color: var(--white);
@@ -1058,7 +1181,6 @@
             color: rgba(255, 255, 255, 0.75);
         }
 
-        /* Карта */
         .map-row {
             grid-column: 1 / -1;
         }
@@ -1306,9 +1428,8 @@
            RESPONSIVE
         ═══════════════════════════════════════ */
         @media (max-width: 1024px) {
-            .menu-grid {
-                grid-template-columns: repeat(3, 1fr);
-                gap: 1.2rem;
+            .menu-grid, .donuts-grid {
+                grid-template-columns: repeat(2, 1fr);
             }
         }
 
@@ -1376,7 +1497,7 @@
                 margin: 2rem auto 0;
             }
 
-            .menu-grid {
+            .menu-grid, .donuts-grid {
                 grid-template-columns: 1fr;
                 max-width: 380px;
                 margin: 0 auto;
@@ -1441,7 +1562,8 @@
             <ul class="nav-menu" id="navMenu">
                 <li><a href="#hero">Главная</a></li>
                 <li><a href="#about">О нас</a></li>
-                <li><a href="#menu">Меню</a></li>
+                <li><a href="#menu">Кофе</a></li>
+                <li><a href="#donuts">Пончики</a></li>
                 <li><a href="#contact">Контакты</a></li>
                 <li><a href="#contact" class="nav-order-btn">Забронировать</a></li>
             </ul>
@@ -1466,7 +1588,7 @@
         <div class="hero-content">
             <div class="hero-eyebrow">Specialty Coffee · С 2019 года</div>
             <h1 class="hero-title">
-                Два пончика<br>и <span class="accent-word">чашка кофе</span>
+                2 пончика<br>и кофе
             </h1>
             <p class="hero-subtitle">
                 Место, где безупречный вкус встречается с безупречной атмосферой. Каждая чашка — маленький шедевр.
@@ -1546,7 +1668,7 @@
         </div>
     </section>
 
-    <!-- Menu -->
+    <!-- Menu (Coffee) -->
     <section class="section menu-section" id="menu">
         <div class="container">
             <div class="section-header reveal">
@@ -1558,7 +1680,6 @@
             </div>
 
             <div class="menu-grid">
-                <!-- Card 1 -->
                 <div class="menu-card reveal" style="transition-delay: 0.1s">
                     <div class="menu-card-visual">
                         <div class="menu-card-tag">★ Бестселлер</div>
@@ -1581,7 +1702,6 @@
                     </div>
                 </div>
 
-                <!-- Card 2 -->
                 <div class="menu-card reveal" style="transition-delay: 0.25s">
                     <div class="menu-card-visual">
                         <div class="menu-card-tag">🌿 Новинка</div>
@@ -1604,7 +1724,6 @@
                     </div>
                 </div>
 
-                <!-- Card 3 -->
                 <div class="menu-card reveal" style="transition-delay: 0.4s">
                     <div class="menu-card-visual">
                         <div class="menu-card-tag">❤️ Классика</div>
@@ -1630,6 +1749,141 @@
         </div>
     </section>
 
+    <!-- Donuts Section (NEW) -->
+    <section class="section donuts-section" id="donuts">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-eyebrow">Freshly Baked</span>
+                <h2 class="section-title">Наши пончики</h2>
+                <p class="section-desc">
+                    Шесть видов воздушных пончиков, приготовленных с любовью каждое утро
+                </p>
+            </div>
+
+            <div class="donuts-grid">
+                <div class="donut-card reveal" style="transition-delay: 0.05s">
+                    <div class="donut-card-visual">
+                        <div class="donut-card-tag">🍩 Хит</div>
+                        <div class="donut-card-gradient donut-grad-1">
+                            <div class="donut-card-emoji">🍩</div>
+                        </div>
+                    </div>
+                    <div class="donut-card-body">
+                        <h3 class="donut-card-name">Классический глазированный</h3>
+                        <div class="donut-card-price">120 ₽</div>
+                        <p class="donut-card-desc">
+                            Нежный дрожжевой пончик с тонкой сахарной глазурью — идеальное начало дня.
+                        </p>
+                        <div class="donut-card-meta">
+                            <span class="meta-chip">Дрожжевой</span>
+                            <span class="meta-chip">Глазурь</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="donut-card reveal" style="transition-delay: 0.15s">
+                    <div class="donut-card-visual">
+                        <div class="donut-card-tag">🍫 Шоколад</div>
+                        <div class="donut-card-gradient donut-grad-2">
+                            <div class="donut-card-emoji">🍩</div>
+                        </div>
+                    </div>
+                    <div class="donut-card-body">
+                        <h3 class="donut-card-name">Шоколадный пончик</h3>
+                        <div class="donut-card-price">140 ₽</div>
+                        <p class="donut-card-desc">
+                            Покрыт густым шоколадным ганашем и посыпан дроблёным фундуком.
+                        </p>
+                        <div class="donut-card-meta">
+                            <span class="meta-chip">Шоколад</span>
+                            <span class="meta-chip">Орехи</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="donut-card reveal" style="transition-delay: 0.25s">
+                    <div class="donut-card-visual">
+                        <div class="donut-card-tag">🍓 Ягодный</div>
+                        <div class="donut-card-gradient donut-grad-3">
+                            <div class="donut-card-emoji">🍩</div>
+                        </div>
+                    </div>
+                    <div class="donut-card-body">
+                        <h3 class="donut-card-name">Клубничный пончик</h3>
+                        <div class="donut-card-price">150 ₽</div>
+                        <p class="donut-card-desc">
+                            С начинкой из натуральной клубники и лёгкой кислинкой в глазури.
+                        </p>
+                        <div class="donut-card-meta">
+                            <span class="meta-chip">Фруктовый</span>
+                            <span class="meta-chip">Начинка</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="donut-card reveal" style="transition-delay: 0.35s">
+                    <div class="donut-card-visual">
+                        <div class="donut-card-tag">🥜 Ореховый</div>
+                        <div class="donut-card-gradient donut-grad-4">
+                            <div class="donut-card-emoji">🍩</div>
+                        </div>
+                    </div>
+                    <div class="donut-card-body">
+                        <h3 class="donut-card-name">Пекановый пончик</h3>
+                        <div class="donut-card-price">160 ₽</div>
+                        <p class="donut-card-desc">
+                            Карамелизированные пеканы и маслянистая глазурь для настоящих гурманов.
+                        </p>
+                        <div class="donut-card-meta">
+                            <span class="meta-chip">Карамель</span>
+                            <span class="meta-chip">Пекан</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="donut-card reveal" style="transition-delay: 0.45s">
+                    <div class="donut-card-visual">
+                        <div class="donut-card-tag">🌺 Экзотика</div>
+                        <div class="donut-card-gradient donut-grad-5">
+                            <div class="donut-card-emoji">🍩</div>
+                        </div>
+                    </div>
+                    <div class="donut-card-body">
+                        <h3 class="donut-card-name">Манго-маракуйя</h3>
+                        <div class="donut-card-price">170 ₽</div>
+                        <p class="donut-card-desc">
+                            Тропическая начинка из манго и маракуйи в яркой глазури.
+                        </p>
+                        <div class="donut-card-meta">
+                            <span class="meta-chip">Тропики</span>
+                            <span class="meta-chip">Фруктовый</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="donut-card reveal" style="transition-delay: 0.55s">
+                    <div class="donut-card-visual">
+                        <div class="donut-card-tag">🧁 Для сладкоежек</div>
+                        <div class="donut-card-gradient donut-grad-6">
+                            <div class="donut-card-emoji">🍩</div>
+                        </div>
+                    </div>
+                    <div class="donut-card-body">
+                        <h3 class="donut-card-name">Солёная карамель</h3>
+                        <div class="donut-card-price">155 ₽</div>
+                        <p class="donut-card-desc">
+                            Идеальный баланс сладкой карамели и морской соли — новый фаворит.
+                        </p>
+                        <div class="donut-card-meta">
+                            <span class="meta-chip">Карамель</span>
+                            <span class="meta-chip">Солёный</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
     <!-- Contact -->
     <section class="section contact-section" id="contact">
         <div class="container">
@@ -1642,7 +1896,6 @@
             </div>
 
             <div class="contact-layout">
-                <!-- Info -->
                 <div class="contact-card reveal-left">
                     <h3 class="contact-card-title">Контактная информация</h3>
 
@@ -1679,7 +1932,6 @@
                     </div>
                 </div>
 
-                <!-- Hours -->
                 <div class="contact-card hours-card reveal-right">
                     <h3 class="contact-card-title">Часы работы</h3>
 
@@ -1718,7 +1970,6 @@
                     </div>
                 </div>
 
-                <!-- Map -->
                 <div class="map-row reveal">
                     <div class="map-frame">
                         <div class="map-content">
@@ -1758,7 +2009,8 @@
                     <ul>
                         <li><a href="#hero">Главная</a></li>
                         <li><a href="#about">О нас</a></li>
-                        <li><a href="#menu">Меню</a></li>
+                        <li><a href="#menu">Кофе</a></li>
+                        <li><a href="#donuts">Пончики</a></li>
                         <li><a href="#contact">Контакты</a></li>
                     </ul>
                 </div>
@@ -1786,14 +2038,14 @@
 
     <!-- JavaScript -->
     <script>
-        // === Preloader ===
+        // Preloader
         window.addEventListener('load', () => {
             setTimeout(() => {
                 document.getElementById('preloader').classList.add('hidden');
             }, 600);
         });
 
-        // === Navbar scroll ===
+        // Navbar scroll
         const navbar = document.getElementById('navbar');
         const backTop = document.getElementById('backTop');
 
@@ -1810,7 +2062,7 @@
             window.scrollTo({ top: 0, behavior: 'smooth' });
         });
 
-        // === Mobile menu ===
+        // Mobile menu
         const hamburger = document.getElementById('hamburger');
         const navMenu = document.getElementById('navMenu');
         const overlay = document.getElementById('overlay');
@@ -1833,7 +2085,7 @@
         overlay.addEventListener('click', closeMenu);
         navMenu.querySelectorAll('a').forEach(a => a.addEventListener('click', closeMenu));
 
-        // === Smooth scroll ===
+        // Smooth scroll
         document.querySelectorAll('a[href^="#"]').forEach(anchor => {
             anchor.addEventListener('click', e => {
                 e.preventDefault();
@@ -1848,7 +2100,7 @@
             });
         });
 
-        // === Scroll Reveal ===
+        // Scroll Reveal
         const reveals = document.querySelectorAll('.reveal, .reveal-left, .reveal-right');
 
         const revealObserver = new IntersectionObserver(
@@ -1860,7 +2112,7 @@
 
         reveals.forEach(el => revealObserver.observe(el));
 
-        // === Open status ===
+        // Open status
         const checkStatus = () => {
             const now = new Date();
             const day = now.getDay();
